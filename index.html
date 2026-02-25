@@ -1,0 +1,10 @@
+<h1>暗号を入力</h1>
+<input  type="text"id="in">
+<button id="btn">発行</button>
+
+<script>
+  document.getElementById('btn').addEventListener('click', function() {
+    const val = document.getElementById('in').value;
+    alert("発行したURL:https://2015kaito8169.github.io/"+val+"/")
+  });
+</script>
